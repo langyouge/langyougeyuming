@@ -2,7 +2,7 @@
 
 <div align="center">
 
-## [**<font color="red" size="6">🔥 >>> 点此进入永久观看入口 <<< 🔥</font>**](https://langyoug.github.io)
+## [**<font color="red" size="6">🔥 >>> 点此进入永久观看入口 <<< 🔥</font>**](https://langyouge.github.io)
 **（建议收藏本页，防止迷路，实时更新最新地址）**
 
 </div>
